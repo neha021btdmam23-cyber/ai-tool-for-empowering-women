@@ -1,0 +1,42 @@
+import streamlit as st
+
+# Title and intro
+st.title("Sahayak: AI Teaching Assistant")
+st.subheader("Empowering Indian Educators with AI")
+
+st.write("""
+In India's under-resourced schools, teachers often manage multiple grades simultaneously.
+Sahayak is designed to help by generating localized content, differentiated materials,
+and visual aids for classrooms.
+""")
+
+# Feature sections
+st.header("Key Features")
+
+# Generate Hyper-Local Content
+if st.button("Generate Hyper-Local Content"):
+    st.success("Example: Marathi story about soil types 🌱")
+
+# Create Differentiated Materials
+uploaded_file = st.file_uploader("Upload a textbook photo", type=["jpg", "png"])
+if uploaded_file:
+    st.info("Multi-grade worksheet generated instantly ✅")
+
+# Instant Knowledge Base
+question = st.text_input("Ask a student question in local language:")
+if question:
+    st.write(f"Answer: Simple explanation for '{question}' with analogies.")
+
+# Design Visual Aids
+if st.button("Generate Visual Aid"):
+    st.image("https://upload.wikimedia.org/wikipedia/commons/5/5c/Water_cycle.png",
+             caption="Water Cycle Diagram Example")
+
+# Go Beyond
+st.header("Innovations")
+st.write("- Audio-based reading assessments (Speech-to-Text)")
+st.write("- On-the-fly educational game generation 🎮")
+st.write("- AI-powered lesson planners 📚")
+
+st.sidebar.title("About")
+st.sidebar.info("Prototype demo of the Sahayak Vision")
